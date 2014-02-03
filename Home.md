@@ -1,4 +1,4 @@
-# Welcome to the EasyCustomLabeling wiki!
+# Welcome to the EasyCustomLabeling wiki! (english)
 
 EasyCustomLabeling is a plugin for [QGIS](http://qgis.org), designed to simplify the work for manual and data defined labeling. 
 The tool duplicates a data vector layer into a new memory layer made of lines, adds all necessary fields for advanced custom labeling (label location, rotation, color, font, callout, alignements...). The resulting layer is activated ready to use labeling tools. 
@@ -6,7 +6,7 @@ Data is saved in Memory Layer provider, which means it is NOT saved to a file or
  
 Please report any bug, issue or feature request either here on Github tracker or in [QGIS redmine tracker](http://hub.qgis.org/projects/easycustomlabeling/)
 
-# Bienvenue sur le wiki de l'extension EasyCustomLabeling pour [QGIS](http://qgis.org)
+# Bienvenue sur le wiki de l'extension EasyCustomLabeling pour [QGIS](http://qgis.org) (français)
 
 EasyCustomLabeling est une extension développée pour simplifer le travail d'étiquetage personnalisé et basé sur des champs de données. 
 Cet outil duplique une couche vecteur dans une couche mémoire de lignes, et y ajoute tous les champs nécessaires pour l'étiquetage personnalisé (emplacement de l'étiquette, rotation, couleur, police, alignements...). La couche résultante est prête à être modifiée directement (éditable et outils d'étiquetages activés). 
