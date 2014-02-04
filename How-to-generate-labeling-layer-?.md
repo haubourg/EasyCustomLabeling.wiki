@@ -12,6 +12,12 @@ QGIS 2 now offers advanced capacities to compute the best placement and even can
 ![field choice dioalog image](https://dl.dropboxusercontent.com/u/72368800/EasyCustomLabeling/field_choice_dialog.png)
 
 5. The labeling layer is generated and added as "Label_mylayername" assuming selected layer's title is mylayername.  
+
+![labeling layer image](https://dl.dropboxusercontent.com/u/72368800/EasyCustomLabeling/labeling_layer1.png)
+
 _If you have more than 500 objects in your layer or layer's selection, you will be warned of a potential huge layer. Maybe you should only label a sub selection ?_
+
+
+![labeling on selection only image](https://dl.dropboxusercontent.com/u/72368800/EasyCustomLabeling/labeling_on_selection_only.png)
 
 
