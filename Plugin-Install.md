@@ -11,4 +11,8 @@ and one entry in plugin Menu:
 
 ![plugin menu entry image](https://dl.dropboxusercontent.com/u/72368800/EasyCustomLabeling/menu_Entry.png)
 
+***
+
 **Highly recommanded** : also install Memory Layer Saver plugin (V >= 3.2) if you want to save projects.
+
+***
