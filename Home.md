@@ -20,6 +20,7 @@ Les données sont sauvées en mémoire, ce qui signifie qu'elles ne sont PAS sau
 5. [How to update a labeling layer when datasource has changed?](https://github.com/haubourg/EasyCustomLabeling/wiki/How-to-update-a-labeling-layer-when-datasource-has-changed%3F)
 
 Vidéo tutorial :  
-`<iframe width="420" height="315" src="//www.youtube.com/embed/0Vc9A8CxfAA" frameborder="0" allowfullscreen></iframe>`
+> <iframe width="420" height="315" src="//www.youtube.com/embed/0Vc9A8CxfAA" frameborder="0" allowfullscreen></iframe>
+
 [ http://youtu.be/0Vc9A8CxfAA]( http://youtu.be/0Vc9A8CxfAA)
 # Manuels et aide en ligne (français)
