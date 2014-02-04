@@ -15,9 +15,7 @@ QGIS 2 now offers advanced capacities to compute the best placement and even can
 
 ![labeling layer image](https://dl.dropboxusercontent.com/u/72368800/EasyCustomLabeling/labeling_layer1.png)
 
-You are now ready to use all labeling tools:
-
-![labeling toolbar activated](http://qgis.org/en/_images/mActionMoveLabel.png)
+You are now ready to use all labeling tools. See How to customize labels ?
 
 _Note: If you have more than 500 objects in your layer or layer's selection, you will be warned of a potential huge layer. Maybe you should only label a sub selection ?_
 
