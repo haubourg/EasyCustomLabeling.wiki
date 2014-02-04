@@ -7,7 +7,7 @@ QGIS 2 now offers advanced capacities to compute the best placement and even can
 
 1. Open some vector data layers you want to label
 2. Select the layer you need to label in layers registry (blue highlight). If you need to label only some features, select them and you will be asked to label selected objects only
-3. click EasyCustomLabeling button (or via menu entry)   ![ECL_button](https://dl.dropboxusercontent.com/u/72368800/EasyCustomLabeling/EasyCustomLabelin0.5.png)
+3. click EasyCustomLabeling button (or via menu entry)   ![ECL_button](https://dl.dropboxusercontent.com/u/72368800/EasyCustomLabeling/ToolBar_button.png)
 4. Dialog to choose the field to use for labeling (you can modify it later in layer's labeling options):
 ![field choice dioalog image](https://dl.dropboxusercontent.com/u/72368800/EasyCustomLabeling/field_choice_dialog.png)
 
