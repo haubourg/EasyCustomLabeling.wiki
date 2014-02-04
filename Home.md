@@ -16,7 +16,7 @@ Les données sont sauvées en mémoire, ce qui signifie qu'elles ne sont PAS sau
 1. [How to Install ?](https://github.com/haubourg/EasyCustomLabeling/wiki/Plugin-Install)
 2. [How to generate and save a labeling layer?] (https://github.com/haubourg/EasyCustomLabeling/wiki/How-to-generate-labeling-layer-%3F)
 3. [How to customize labels?] (https://github.com/haubourg/EasyCustomLabeling/wiki/How-to-customize-labels%3F)
-4. How to batch Customize labels?
+4. [How to batch customize labels ?](https://github.com/haubourg/EasyCustomLabeling/wiki/How-to-batch-customize-labels-%3F)
 5. How to update a labeling layer when datasource has changed?
 
 Vidéo tutorial :  [ http://youtu.be/0Vc9A8CxfAA]( http://youtu.be/0Vc9A8CxfAA)
