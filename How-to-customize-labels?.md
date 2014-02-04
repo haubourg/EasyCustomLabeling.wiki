@@ -23,7 +23,4 @@ Toolbar button description:
 
 ***
 
-1.Fix labels to current location (Pin)
-2.Move labels 
-3.Reset label location (Unpin)
-4.Rotate / change label properties (color, font, alignement, etc..)
+See a short video here
