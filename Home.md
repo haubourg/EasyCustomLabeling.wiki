@@ -13,7 +13,7 @@ Cet outil duplique une couche vecteur dans une couche mémoire de lignes, et y a
 Les données sont sauvées en mémoire, ce qui signifie qu'elles ne sont PAS sauvées dans un fichier ou une base. Pour sauver ces données et pouvoir réouvrir un projet avec les étiquettes, il faut installer l'extension [Memory Layer Saver](http://hub.qgis.org/projects/memorylayersaver) (v >=3.2), qui sauve toutes les couches mémoires dans un fichier Qdatastream (fichier: projet_qgis.qgs.mldata)
 
 # Manual and help pages (english)
-1. How to Install ?
+1. [How to Install ?](https://github.com/haubourg/EasyCustomLabeling/wiki/Plugin-Install) ?
 2. How to generate and save a labeling layer ?
 3. How to customize labels?
 4. How to batch Customize labels?
