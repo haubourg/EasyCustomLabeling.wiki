@@ -13,4 +13,4 @@ Then invert selection, and do two updates:
 
 and save:
 
-![batch label result](https://www.dropbox.com/s/9zeg6tj34wu66zh/batch_label.png)
+![batch label result](https://dl.dropboxusercontent.com/u/72368800/EasyCustomLabeling/batch_label.png)
