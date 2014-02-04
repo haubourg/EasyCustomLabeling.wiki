@@ -1,5 +1,8 @@
 _Note: this sections is a bit poor in QGIS manual. Please tell if you have time or ressources to fill it up!_
 
+
+***
+Toolbar button description:
 ![Open labeling properties button image](http://qgis.org/en/_images/mActionLabeling.png) : Open Labeling properties for current layer
 
 ![Show pinned labels button ](http://qgis.org/en/_images/mActionShowPinnedLabels.png) :  Show pinned labels with a green box.
@@ -13,11 +16,12 @@ _Note: this sections is a bit poor in QGIS manual. Please tell if you have time 
 ![Rotate label tool](http://qgis.org/en/_images/mActionRotateLabel.png): Rotate label tool
 
 
-![Change Label Properties tool])http://qgis.org/en/_images/mActionChangeLabelProperties.png: Change Label Properties tool. Shows following dialog for clicked label:
+![Change Label Properties tool](http://qgis.org/en/_images/mActionChangeLabelProperties.png): Change Label Properties tool. Shows following dialog for clicked label:
 
 ![Change label properties dialog](https://dl.dropboxusercontent.com/u/72368800/EasyCustomLabeling/change_label_properties.png)
  
 
+***
 
 1.Fix labels to current location (Pin)
 2.Move labels 
