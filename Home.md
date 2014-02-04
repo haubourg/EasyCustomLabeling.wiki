@@ -19,4 +19,5 @@ Les données sont sauvées en mémoire, ce qui signifie qu'elles ne sont PAS sau
 4. How to batch Customize labels?
 5. How to update a labeling layer when datasource has changed?
 
+Vidéo tutorial :  [ http://youtu.be/0Vc9A8CxfAA]( http://youtu.be/0Vc9A8CxfAA)
 # Manuels et aide en ligne (français)
