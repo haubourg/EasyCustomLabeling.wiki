@@ -24,3 +24,8 @@ Vidéo tutorial :
 
 [ http://youtu.be/0Vc9A8CxfAA]( http://youtu.be/0Vc9A8CxfAA)
 # Manuels et aide en ligne (français)
+1. [Comment installer l'extension ?](https://github.com/haubourg/EasyCustomLabeling/wiki/installation)
+2. [Comment créer une couche d'étiquettes?] (https://github.com/haubourg/EasyCustomLabeling/wiki/créatino d'une couche d'étiquettes%3F)
+3. [Comment personnaliser les étiquettes?] (https://github.com/haubourg/EasyCustomLabeling/wiki/How-to-customize-labels%3F)
+4. [Comment modifier les étiquettes en masse ?](https://github.com/haubourg/EasyCustomLabeling/wiki/How-to-batch-customize-labels-%3F)
+5. [Comment mettre à jour les étiquettes si la donnée source a changé?](https://github.com/haubourg/EasyCustomLabeling/wiki/How-to-update-a-labeling-layer-when-datasource-has-changed%3F)
