@@ -23,4 +23,3 @@ Description de la barre d'outils:
 
 ***
 
-Démonstration vidéo (en anglais pour l'instant)
