@@ -16,7 +16,7 @@ Description de la barre d'outils:
 ![Rotate label tool](http://qgis.org/en/_images/mActionRotateLabel.png): Rotation de l'étiquette
 
 
-![Change Label Properties tool](http://qgis.org/en/_images/mActionChangeLabelProperties.png):Modifier les propriétés d'une étiquette
+![Change Label Properties tool](http://qgis.org/en/_images/mActionChangeLabelProperties.png): Modifier les propriétés d'une étiquette: 
 
 ![Change label properties dialog](https://dl.dropboxusercontent.com/u/72368800/EasyCustomLabeling/change_label_properties.png)
  
