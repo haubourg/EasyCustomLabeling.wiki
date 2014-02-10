@@ -5,11 +5,11 @@ Install is easy:
 
 EasyCustom labeling adds a button in labeling toolbar:
 
-![Toolbar button image](https://github.com/haubourg/EasyCustomLabeling/blob/master/EasyCustomLabeling/doc/Toolbar_Button.png)
+![Toolbar button image](https://dl.dropboxusercontent.com/u/72368800/EasyCustomLabeling/Toolbar_Button.png)
 
 and one entry in plugin Menu:
 
-![plugin menu entry image](https://github.com/haubourg/EasyCustomLabeling/blob/master/EasyCustomLabeling/doc/menu_Entry.png)
+![plugin menu entry image](https://dl.dropboxusercontent.com/u/72368800/EasyCustomLabeling/menu_Entry.png)
 
 ***
 
