@@ -1,5 +1,7 @@
 Ideas lists for next versions:
 
+- check why sometimes selection is not taken into account. 
+
 - do not use a condionnal expression to mask CallOut, users get disappointed when trying to change Callout Color.
 
 - Add options to let the CallOut color follow Label color
