@@ -5,3 +5,7 @@ Ideas lists for next versions:
 - Add options to let the CallOut color follow Label color
 
 - check if mem Layer is correctly indexed (spatial and attributes)
+
+-see if it is possible to let labeling engine check multiple locations like for point features. Line feature with horizontal labeling option is more than suboptimal
+
+- log why pinning labels sometimes displace theme far away, and not always in the same place.
