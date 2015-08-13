@@ -14,5 +14,3 @@ Ideas lists for next versions:
 
 - let the user choose between a complete duplication not altering geometry , and a layer allowing callout? is ther a plugin solution to draw callouts even with source geometry?
 
-
-<iframe src="https://www.google.com/maps/d/embed?mid=zoUnaHYA3M-Q.kuF8_5cuIPRk" width="640" height="480"></iframe>
